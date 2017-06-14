@@ -1,5 +1,6 @@
 .gitconfig
 ==========
+```
 [alias]
   s  = status
   sm = status -uno
@@ -25,3 +26,4 @@
   au = add -u
   cont = rebase --continue
   ignore = update-index --assume-unchanged
+```
